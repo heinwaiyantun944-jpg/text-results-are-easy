@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    text-align: center;
+}
+table{
+    text-align: center;
+    margin: 0px 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    background: gold;
+    color: light rgb(77, 185, 236);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 90%;
+}
+table:hover{
+    border-radius: 50px;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 12px 20px;
+    border-bottom: 1px solid #444;
+}
+th{
+    background-color: #eee866;
+    color: #74c82a;
+    font-size: bold;
+}
+tr:hover{
+    background-color: #39c6ea;
+}
